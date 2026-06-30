@@ -13,4 +13,4 @@ This extension does **not** collect, store, transmit, or share any personal data
 The extension requests only the `activeTab` permission, which grants temporary
 access to the current tab when you explicitly invoke the extension.
 
-For questions, contact: huy.vo@giftee.co
+For questions, contact: huysgh94@gmail.com
